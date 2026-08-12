@@ -1,0 +1,6 @@
+{
+  "name": "Speech Emotion Recognition Studio",
+  "description": "Step-by-step interactive lab and Python machine learning workspace for Speech Emotion Recognition using RAVDESS dataset with MFCCs, pitch, energy, CNN/LSTM models, and live audio prediction.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
